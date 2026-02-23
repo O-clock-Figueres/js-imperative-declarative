@@ -1,0 +1,44 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Impact, "Arial Narrow Bold", sans-serif;
+  font-size: 36px;
+}
+
+.container {
+  width: 100dvw;
+  height: 100dvh;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  column-gap: 2rem;
+}
+
+.result {
+  width: 100%;
+  text-align: center;
+}
+
+.btn {
+  border: solid 1px black;
+  width: 96px;
+  height: 96px;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+#increment {
+  border-radius: 0 1rem 1rem 0;
+  background-color: greenyellow;
+}
+
+#decrement {
+  border-radius: 1rem 0 0 1rem;
+  background-color: crimson;
+}
